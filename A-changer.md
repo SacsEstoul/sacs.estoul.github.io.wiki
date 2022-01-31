@@ -1,4 +1,5 @@
-* cliquez sur la photo pour plus de détails
-* ecrire les instructions
+ [x] cliquez sur la photo pour plus de détails 
 
-* demander à mom si on pourrait mettre son logo à la place de Estoul
+ [ ] ecrire les instructions
+
+ [ ] demander à mom si on pourrait mettre son logo à la place de Estoul
